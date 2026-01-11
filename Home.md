@@ -2,6 +2,7 @@
 - [Installing Mable](https://github.com/n-xiao/mable/wiki/Installing-Mable)
 - Updating Mable
 - [Uninstalling Mable](https://github.com/n-xiao/mable/wiki/Uninstalling-Mable)
+- [Building from source](https://github.com/n-xiao/mable/wiki/Building-Mable-from-Source)
 
 ## Usage
 - Countdowns
