@@ -47,7 +47,7 @@ width=600/>
 - Attempt to launch Mable.
 
 > [!NOTE]
-> Mable may not start. **This is normal** — just click `Done`.\
+> Mable may not start. **This is normal** — just click **Done**.\
 > <img src="https://github.com/n-xiao/mable-artifacts/blob/main/media/user-docs/install-problems-pictures/mac/not-opened-mac.png"
 width=300/>\
 > You can [read why](https://github.com/n-xiao/mable/wiki/Notarising-Problem)
@@ -72,7 +72,8 @@ width=300/>
 <img src="https://github.com/n-xiao/mable-artifacts/blob/main/media/user-docs/install-problems-pictures/mac/verify-open-mac.png"
 width=300/>
 
-Mable should now launch properly. You do not need to repeat the steps above when you launch the app again.
+Mable should now launch properly. **You do not need to repeat the steps above when you launch the app again.**
+
 If you reinstall/update Mable, you may have to repeat the steps above.
 
 Mable will store its data in `/Users/your-name/mable_data`.
