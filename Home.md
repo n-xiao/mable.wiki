@@ -1,7 +1,7 @@
 ## Installing, Updating & Uninstalling
 - [Installing Mable](https://github.com/n-xiao/mable/wiki/Installing-Mable)
 - Updating Mable
-- Uninstalling Mable
+- [Uninstalling Mable](https://github.com/n-xiao/mable/wiki/Uninstalling-Mable)
 
 ## Usage
 - Countdowns
