@@ -8,7 +8,7 @@
 ### Step 2: Disable Smart App Control
 > [!WARNING]
 > The installer will **malfunction** if Smart App Control is enabled.\
-> You can read why 
+> You can [read why](https://github.com/n-xiao/mable/wiki/Notarising-Problem)
 >
 
 You only have to do this once.
@@ -49,7 +49,8 @@ width=600/>
 > [!NOTE]
 > Mable may not start. **This is normal** — just click `Done`.\
 > <img src="https://github.com/n-xiao/mable-artifacts/blob/main/media/user-docs/install-problems-pictures/mac/not-opened-mac.png"
-width=300/>
+width=300/>\
+> You can [read why](https://github.com/n-xiao/mable/wiki/Notarising-Problem)
 >
 
 Continue with the steps below; you only have to do this once:
@@ -72,7 +73,6 @@ width=300/>
 width=300/>
 
 Mable should now launch properly. You do not need to repeat the steps above when you launch the app again.
+If you reinstall/update Mable, you may have to repeat the steps above.
 
 Mable will store its data in `/Users/your-name/mable_data`.
-
-If you reinstall/update Mable, you may have to repeat the steps above.
