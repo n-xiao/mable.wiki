@@ -33,6 +33,11 @@ If you accidentally ran the installer with Smart App Control enabled,
 
 # Install on MacOS
 
+> [!NOTE]
+> Intel Macs are not supported at the moment.\
+> If you have an Intel Mac, you can still build Mable from source.
+>
+
 ### Step 1: Download the app
 
 - Go to [releases and download](https://github.com/n-xiao/mable/releases) the `zip` file containing the latest version of Mable.
