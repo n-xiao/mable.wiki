@@ -1,5 +1,5 @@
 ## Installing, Updating & Uninstalling
-- Installing Mable
+- [Installing Mable](https://github.com/n-xiao/mable/wiki/Installing-Mable)
 - Updating Mable
 - Uninstalling Mable
 
@@ -11,4 +11,4 @@
 
 ## Frequently Asked Topics
 - Feature Requests
-- Notarising
+- [Notarising](https://github.com/n-xiao/mable/wiki/Notarising-Problem)
