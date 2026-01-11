@@ -2,12 +2,13 @@
 
 ### Step 1: Download the installer
 
-- Go to [releases](https://github.com/n-xiao/mable/releases) and download the `zip` file containing the latest version of Mable.
+- Go to [releases and download](https://github.com/n-xiao/mable/releases) the `zip` file containing the latest version of Mable.
 - Open the `zip` file with File Explorer and click `Extract All`.
 
 ### Step 2: Disable Smart App Control
 > [!WARNING]
-> The installer will **malfunction** if Smart App Control is enabled.
+> The installer will **malfunction** if Smart App Control is enabled.\
+> You can read why 
 >
 
 You only have to do this once.
@@ -16,10 +17,13 @@ You only have to do this once.
 - Under `Smart App Control`, click `Smart App Control settings`
 - Ensure that `Smart App Control` is **turned off**.
 
+<img src="https://github.com/n-xiao/mable-artifacts/blob/main/media/user-docs/install-problems-pictures/win/windows-sac.png" width="500"/>
+<br/><br/>
+
 If you accidentally ran the installer with Smart App Control enabled,
 - Open `Task Manager` by pressing `ctrl+shift+escape` simultaneously.
 - Locate the process named `Installer of mable` and click `End task`.
-- You can then follow the steps above and continue as normal.
+- You can then restart Step 2 and continue as usual.
 
 ### Step 3: Run the installer
 
@@ -31,25 +35,44 @@ If you accidentally ran the installer with Smart App Control enabled,
 
 ### Step 1: Download the app
 
-- Go to [releases](https://github.com/n-xiao/mable/releases) and download the `zip` file containing the latest version of Mable.
-- Extract the `zip` file with Finder.
+- Go to [releases and download](https://github.com/n-xiao/mable/releases) the `zip` file containing the latest version of Mable.
+- Extract the `zip` file by double clicking it.
 - Move Mable to your `Applications` folder (Recommended).
+
+<img src="https://github.com/n-xiao/mable-artifacts/blob/main/media/user-docs/install-problems-pictures/mac/applications-folder-mac.png"
+width=600/>
 
 ### Step 2: Launch the app
 
 - Attempt to launch Mable.
 
 > [!NOTE]
-> Mable may not start. **This is normal.**
+> Mable may not start. **This is normal** — just click `Done`.\
+> <img src="https://github.com/n-xiao/mable-artifacts/blob/main/media/user-docs/install-problems-pictures/mac/not-opened-mac.png"
+width=300/>
 >
 
-Continue with the steps below — you only have to do this once:
+Continue with the steps below; you only have to do this once:
 - Open `System Settings` and navigate to `Privacy & Security`.
 - In `Privacy & Security`, scroll all the way down.
 - Under the `Security` subsection, you should see that "mable was blocked..."
-- Click **Open Anyway**, and click **Open Anyway** again for the popup that is shown.
+- Click **Open Anyway**
+
+<img src="https://github.com/n-xiao/mable-artifacts/blob/main/media/user-docs/install-problems-pictures/mac/settings-mac.png"
+width=500/>
+
+- Click **Open Anyway** again for the popup that is shown.
+
+<img src="https://github.com/n-xiao/mable-artifacts/blob/main/media/user-docs/install-problems-pictures/mac/open-anyway-mac.png"
+width=300/>
+
 - Authorise the action with Touch ID or your Password.
 
+<img src="https://github.com/n-xiao/mable-artifacts/blob/main/media/user-docs/install-problems-pictures/mac/verify-open-mac.png"
+width=300/>
+
 Mable should now launch properly. You do not need to repeat the steps above when you launch the app again.
+
+Mable will store its data in `/Users/your-name/mable_data`.
 
 If you reinstall/update Mable, you may have to repeat the steps above.
