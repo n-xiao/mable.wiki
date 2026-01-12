@@ -21,6 +21,7 @@ These should be in your `PATH`:
 
 ## Step 1: Clone and build
 - Clone `https://github.com/n-xiao/mable`.
+- Run `gradle wrapper` in the project root directory.
 - Run `./gradlew build` in the project root directory.
 - Run `./gradlew run` to confirm that there are no runtime errors.
 
