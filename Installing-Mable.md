@@ -1,3 +1,7 @@
+> [!IMPORTANT]
+> Mable is in open-beta. You may experience bugs and software instability.
+>
+
 # Install on Windows
 
 ### Step 1: Download the installer
