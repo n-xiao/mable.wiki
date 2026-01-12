@@ -1,3 +1,7 @@
+> [!Tip]
+> Join the [Discord server](https://discord.gg/MCxFTMxQ7u) to be notified when a new version of Mable is released!
+>
+
 ## Updating Mable on Windows
 
 ### Step 1: Make a backup of your data
