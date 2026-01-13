@@ -12,7 +12,7 @@
 ### Step 2: Disable Smart App Control
 > [!WARNING]
 > The installer will **malfunction** if Smart App Control is enabled.\
-> You can [read why](https://github.com/n-xiao/mable/wiki/Notarising-Problem)
+> [Why does this happen?](https://github.com/n-xiao/mable/wiki/Notarising-Problem)
 >
 
 You only have to do this once.
@@ -59,7 +59,7 @@ width=600/>
 > Mable may not start. **This is normal** — just click **Done**.\
 > <img src="https://github.com/n-xiao/mable-artifacts/blob/main/media/user-docs/install-problems-pictures/mac/not-opened-mac.png"
 width=300/>\
-> You can [read why](https://github.com/n-xiao/mable/wiki/Notarising-Problem)
+> [Why does this happen?](https://github.com/n-xiao/mable/wiki/Notarising-Problem)
 >
 
 Continue with the steps below; you only have to do this once:
