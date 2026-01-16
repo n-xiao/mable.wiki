@@ -5,7 +5,7 @@
 - [Building from source](https://github.com/n-xiao/mable/wiki/Building-Mable-from-Source)
 
 ## Usage
-- Countdowns
+- [Countdowns](https://github.com/n-xiao/mable/wiki/Countdowns)
 - Heads Up Display
 - Folders
 - Syncing Data
