@@ -31,7 +31,7 @@ You can use your mouse cursor to hover over a Countdown, revealing additional in
 </div>
 <br></br>
 
-On the left, just above the Countdown, the "ghost text" will provide the current status of the Countdown: it can be "Ongoing", "Completed", "Overdue", "Due tomorrow" or "Due today". In this example, the Countdown is marked as "Ongoing". On the right, it displays the Countdown's due date.
+On the left, just above the Countdown, the *ghost text* will provide the current status of the Countdown: it can be "Ongoing", "Completed", "Overdue", "Due tomorrow" or "Due today". In this example, the Countdown is marked as "Ongoing". On the right, it displays the Countdown's due date.
 
 To cancel the creation of a Countdown, you can simply close the Countdown creator window.
 
@@ -40,7 +40,7 @@ To cancel the creation of a Countdown, you can simply close the Countdown creato
 >
 
 ## Selecting Countdowns
-In Mable, you can use your mouse to left-click any individual Countdown you wish to select it. Selected Countdowns are highlighted, and their "ghost text" will remain visible.
+In Mable, you can use your mouse to left-click any individual Countdown you wish to select it. Selected Countdowns are highlighted, and their *ghost text* will remain visible.
 
 ### Selecting with shift-click
 When you select a Countdown, you can **hold down** your `Shift` key and select **another** Countdown to select **all other Countdowns** that are in between, inclusively.
