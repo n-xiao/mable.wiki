@@ -6,7 +6,7 @@ In Mable, you can create a Countdown by right-clicking anywhere in the Countdown
 
 <div align="center">
 <figure>
-  <img src="https://github.com/n-xiao/mable-artifacts/blob/main/media/user-docs/countdowns/mable-countdown-creation-1.gif" height="400"/>
+  <img src="https://github.com/n-xiao/mable-artifacts/blob/main/media/user-docs/countdowns/mable-countdown-creation-1.gif"/>
   <figcaption><sub><br></br>Creating a Countdown</sub></figcaption>
 </figure>
 </div>
@@ -25,7 +25,7 @@ You can use your mouse cursor to hover over a Countdown, revealing additional in
 
 <div align="center">
 <figure>
-  <img src="https://github.com/n-xiao/mable-artifacts/blob/main/media/user-docs/countdowns/mable-countdowns-demo.gif" height="200"/>
+  <img src="https://github.com/n-xiao/mable-artifacts/blob/main/media/user-docs/countdowns/mable-countdowns-demo.gif"/>
   <figcaption><sub><br></br>Hovering over a Countdown</sub></figcaption>
 </figure>
 </div>
@@ -47,7 +47,7 @@ When you select a Countdown, you can **hold down** your `Shift` key and select *
 
 <div align="center">
 <figure>
-  <img src="https://github.com/n-xiao/mable-artifacts/blob/main/media/user-docs/countdowns/mable-countdown-shift-select.gif" height="400"/>
+  <img src="https://github.com/n-xiao/mable-artifacts/blob/main/media/user-docs/countdowns/mable-countdown-shift-select.gif"/>
   <figcaption><sub><br></br>Selecting multiple Countdowns with shift-click</sub></figcaption>
 </figure>
 </div>
@@ -67,7 +67,7 @@ In Mable, if you hold down your *meta* key (`Ctrl` on Windows and `⌘ command` 
 
 <div align="center">
 <figure>
-  <img src="https://github.com/n-xiao/mable-artifacts/blob/main/media/user-docs/countdowns/mable-countdown-meta-select.gif" height="400"/>
+  <img src="https://github.com/n-xiao/mable-artifacts/blob/main/media/user-docs/countdowns/mable-countdown-meta-select.gif"/>
   <figcaption><sub><br></br>Deselecting multiple Countdowns with meta-click</sub></figcaption>
 </figure>
 </div>
@@ -91,7 +91,7 @@ To edit a Countdown, hover over the Countdown you want to edit and right-click w
 
 <div align="center">
 <figure>
-  <img src="https://github.com/n-xiao/mable-artifacts/blob/main/media/user-docs/countdowns/mable-countdown-edit.gif" height="400"/>
+  <img src="https://github.com/n-xiao/mable-artifacts/blob/main/media/user-docs/countdowns/mable-countdown-edit.gif"/>
   <figcaption><sub><br></br>Editing a Countdown</sub></figcaption>
 </figure>
 </div>
@@ -116,7 +116,7 @@ To delete a Countdown, hover over the Countdown you wish to delete, right-click 
 
 <div align="center">
 <figure>
-  <img src="https://github.com/n-xiao/mable-artifacts/blob/main/media/user-docs/countdowns/mable-countdown-delete.gif" height="400"/>
+  <img src="https://github.com/n-xiao/mable-artifacts/blob/main/media/user-docs/countdowns/mable-countdown-delete.gif"/>
   <figcaption><sub><br></br>Deleting a Countdown</sub></figcaption>
 </figure>
 </div>
@@ -131,7 +131,7 @@ Instead of deleting a Countdown, you can always mark it as complete. Similar to 
 
 <div align="center">
 <figure>
-  <img src="https://github.com/n-xiao/mable-artifacts/blob/main/media/user-docs/countdowns/mable-countdown-mark-complete.png" height="400"/>
+  <img src="https://github.com/n-xiao/mable-artifacts/blob/main/media/user-docs/countdowns/mable-countdown-mark-complete.png"/>
   <figcaption><sub><br></br>Marking a Countdown as complete</sub></figcaption>
 </figure>
 </div>
