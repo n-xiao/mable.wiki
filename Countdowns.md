@@ -45,11 +45,6 @@ In Mable, you can use your mouse to left-click any individual Countdown you wish
 ### Selecting with shift-click
 When you select a Countdown, you can **hold down** your `Shift` key and select **another** Countdown to select **all other Countdowns** that are in between, inclusively.
 
-> [!Tip]
-> - If you shift-click on any Countdown whilst no Countdown is selected, all Countdowns between the first Countdown and the Countdown that was clicked on will be selected, inclusively.
-> - If you click, then shift-click on the same Countdown, that Countdown and all other Countdowns that follow it will be selected, until the last Countdown.
->
-
 <div align="center">
 <figure>
   <img src="https://github.com/n-xiao/mable-artifacts/blob/main/media/user-docs/countdowns/mable-countdown-shift-select.gif" height="400"/>
@@ -60,14 +55,15 @@ When you select a Countdown, you can **hold down** your `Shift` key and select *
 
 You can click on any empty space to deselect all Countdowns.
 
+> [!Tip]
+> - If you shift-click on any Countdown whilst no Countdown is selected, all Countdowns between the first Countdown and the Countdown that was clicked on will be selected, inclusively.
+> - If you click, then shift-click on the same Countdown, that Countdown and all other Countdowns that follow it will be selected, until the last Countdown.
+>
+
 <br></br>
 
 ### Selecting with meta-click
 In Mable, if you hold down your *meta* key (`Ctrl` on Windows and `⌘ command` for Mac), you can select — or deselect — multiple, individual Countdowns.
-
-> [!Tip]
-> Meta-click and shift-click functionalities compliment each other; you can use shift-click to select multiple Countdowns, then meta-click to deselect certain Countdowns, as demonstrated below.
->
 
 <div align="center">
 <figure>
@@ -76,6 +72,10 @@ In Mable, if you hold down your *meta* key (`Ctrl` on Windows and `⌘ command` 
 </figure>
 </div>
 <br></br>
+
+> [!Tip]
+> Meta-click and shift-click functionalities compliment each other; you can use shift-click to select multiple Countdowns, then meta-click to deselect certain Countdowns, as demonstrated below.
+>
 
 <br></br>
 
