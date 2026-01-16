@@ -148,7 +148,7 @@ Countdowns can have multiple appearances as they change **dynamically**, based o
 
 <div align="center">
 <figure>
-  <img src="https://github.com/n-xiao/mable-artifacts/blob/main/media/user-docs/countdowns/mable-countdown-appearances.png" height="400"/>
+  <img src="https://github.com/n-xiao/mable-artifacts/blob/main/media/user-docs/countdowns/mable-countdown-appearances.png"/>
   <figcaption><sub><br></br>Different appearances of Countdowns</sub></figcaption>
 </figure>
 </div>
