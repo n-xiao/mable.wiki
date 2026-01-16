@@ -68,7 +68,7 @@ In Mable, if you hold down your *meta* key (`Ctrl` on Windows and `⌘ command` 
 <div align="center">
 <figure>
   <img src="https://github.com/n-xiao/mable-artifacts/blob/main/media/user-docs/countdowns/mable-countdown-meta-select.gif" height="400"/>
-  <figcaption><sub><br></br>Deselecting multiple Countdowns with shift-click</sub></figcaption>
+  <figcaption><sub><br></br>Deselecting multiple Countdowns with meta-click</sub></figcaption>
 </figure>
 </div>
 <br></br>
