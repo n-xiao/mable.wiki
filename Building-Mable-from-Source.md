@@ -1,4 +1,4 @@
-> [!WARNING]
+> [!Note]
 > This guide is for **advanced users**.
 > If you wish to install Mable, you should use [this guide](https://github.com/n-xiao/mable/wiki/Installing-Mable).
 >
