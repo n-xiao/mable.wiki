@@ -74,7 +74,7 @@ In Mable, if you hold down your *meta* key (`Ctrl` on Windows and `⌘ command` 
 <br></br>
 
 > [!Tip]
-> Meta-click and shift-click functionalities compliment each other; you can use shift-click to select multiple Countdowns, then meta-click to deselect certain Countdowns, as demonstrated below.
+> Meta-click and shift-click functionalities compliment each other; you can use shift-click to select multiple Countdowns, then meta-click to deselect certain Countdowns, as demonstrated above.
 >
 
 <br></br>
@@ -108,11 +108,11 @@ If you do not wish to make any modifications, you can always close the window. Y
 
 ## Deleting a Countdown
 
+To delete a Countdown, hover over the Countdown you wish to delete, right-click with your mouse and click **Delete**. 
+
 > [!Caution]
 > As of version `2.0.0-beta`, this action cannot be undone. Undo and redo options have been planned/are in the works.
 >
-
-To delete a Countdown, hover over the Countdown you wish to delete, right-click with your mouse and click **Delete**. 
 
 <div align="center">
 <figure>
