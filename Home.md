@@ -5,10 +5,12 @@
 - [Building from source](https://github.com/n-xiao/mable/wiki/Building-Mable-from-Source)
 
 ## Usage
-- [Countdowns](https://github.com/n-xiao/mable/wiki/Countdowns)
-- Heads Up Display
-- Folders
-- Syncing Data
+> [!NOTE]
+> Usage guides are under construction!
+>
+> We're working on bringing it up to speed with the latest release of v3.0.0-beta.\
+> Apologies for any inconvenience caused :(
+>
 
 ## Frequently Asked Topics
 - Feature Requests
